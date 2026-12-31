@@ -11,6 +11,16 @@ It appears in the Apps list as **Network Device Scanner**; the file is `netscan.
 
 > **Status:** developed and tested against Flipper OS in an emulator. Several features depend on a real network segment and have not been seen working on a Flipper One yet. See [Not yet verified on real hardware](#not-yet-verified-on-real-hardware).
 
+## Screenshots
+
+Taken from the Flipper OS emulator's remote view.
+
+| | |
+|---|---|
+| ![Apps list](screenshots/apps-list.png) In the Apps list | ![Start screen](screenshots/devices-start.png) Before a scan |
+| ![Scan results](screenshots/devices-scanned.png) After a scan | ![Details](screenshots/details.png) Details, with open ports |
+| ![Network menu](screenshots/network-menu.png) Choosing the network | ![Subnet editor](screenshots/subnet-editor.png) Manual subnet editor |
+
 ## Files
 
 | File | What it is |
@@ -18,6 +28,7 @@ It appears in the Apps list as **Network Device Scanner**; the file is `netscan.
 | `netscan.fap.py` | The app. This is the only file the device needs. |
 | `netscan.oui.txt` | Optional manufacturer table, not kept in this repository. You build it with one command. See [Vendor names](#vendor-names). |
 | `CHANGELOG.md` | What changed in each version. |
+| `screenshots/` | The images used on this page. |
 | `LICENSE` | MIT. |
 
 On the device, keep `netscan.fap.py` and `netscan.oui.txt` in the same folder. The app looks for the table beside itself first.
@@ -220,6 +231,10 @@ The app was developed against Flipper OS running in an emulator. The emulator hi
 ## Credits
 
 The echo code follows the approach of the stock Ping app in Flipper Devices' [flipctl-apps](https://github.com/flipperdevices/flipctl-apps) repository (MIT): an unprivileged ICMP socket, with no ping binary and no sudo. Vendor names come from the IEEE's public registry.
+
+## How it was built
+
+This app was written with AI assistance. The code was reviewed by a human who has been programming in Python for years, and it has been tested in emulation until the Flipper One, the device it is meant for, is released. Fixes that come out of testing on the real device will be recorded in [CHANGELOG.md](CHANGELOG.md).
 
 This project is not affiliated with Flipper Devices.
 
