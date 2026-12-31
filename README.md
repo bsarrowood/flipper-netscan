@@ -161,7 +161,7 @@ Switching to another device resets the figures.
 
 Press **Enter** on a device to save it, and Enter again to remove it. You can also use Save on the Details page. Saved devices are tagged `saved`, and are remembered between launches.
 
-The point of the list is switching: with two or more devices saved, Ping starts at the lowest IP on the list and its Host key steps through the rest in IP order, whatever order you saved them in.
+The point of the list is switching: with two or more devices saved, Ping starts at the lowest IP on the list and its Host key steps through the rest in IP order, regardless of the order you saved them in.
 
 ## How devices are found
 
