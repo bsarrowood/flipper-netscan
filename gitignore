@@ -1,0 +1,7 @@
+# The manufacturer table is built locally with:  python3 netscan.fap.py --update-oui
+netscan.oui.txt
+oui.csv
+
+# Python
+__pycache__/
+*.pyc
